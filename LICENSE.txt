@@ -1,0 +1,31 @@
+Coupled-Flux-Emergence License (Attribution & Non-Commercial)
+Copyright (c) 2026 bouly2812
+
+DEUTSCH:
+1. Freie Einsicht und Nutzung: Jeder darf die Inhalte, Gleichungen, Texte und
+   Code-Beispiele dieses Repositories einsehen, kopieren, für private Zwecke
+   oder nicht-kommerzielle Forschung nutzen und darauf aufbauen.
+2. Pflicht zur Namensnennung (Attribution): Bei jeder Verwendung, Weitergabe,
+   Veröffentlichung oder Weiterentwicklung muss der Urheber eindeutig und
+   sichtbar mit dem Namen/Handle "bouly2812" sowie einem Verweis auf dieses
+   Repository genannt werden.
+3. Verbot unvergüteter kommerzieller Nutzung: Jede kommerzielle Nutzung,
+   Verwertung, Integration in kommerzielle Produkte oder Dienstleistungen sowie
+   der Verkauf (ganz oder in Teilen) ist ohne vorherige schriftliche Zustimmung
+   und angemessene Vergütungsvereinbarung mit dem Urheber untersagt.
+
+ENGLISH:
+1. Free Inspection and Non-Commercial Use: Permission is granted to view, copy,
+   use, and build upon the contents, equations, texts, and code in this
+   repository for personal purposes or non-commercial research.
+2. Mandatory Attribution: Any use, redistribution, publication, or derivative
+   work must clearly and visibly credit the author "bouly2812" and reference
+   this repository.
+3. Prohibition of Uncompensated Commercial Use: Any commercial use,
+   exploitation, integration into commercial products or services, or sale (in
+   whole or in part) is strictly prohibited without prior written consent and a
+   compensation agreement with the author.
+
+HAFTUNGSAUSSCHLUSS / DISCLAIMER:
+THE SOFTWARE AND THEORETICAL MODELS ARE PROVIDED "AS IS", WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED.
